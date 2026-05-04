@@ -1,0 +1,582 @@
+Aqui está o código atualizado com o número de telefone 84987263395 (formato internacional: 5584987263395).
+
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Dodo Fibras | Especialista em Fibra de Vidro</title>
+<!-- Google Fonts & ícones profissionais -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f7fc;
+    color: #1e293b;
+    padding-bottom: 76px;
+  }
+
+  /* HEADER mais elegante */
+  .app-header {
+    background: linear-gradient(135deg, #0f2b3d 0%, #1b4a5f 100%);
+    backdrop-filter: blur(2px);
+    padding: 20px 20px 18px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+  }
+
+  .logo-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .logo-icon {
+    font-size: 34px;
+    filter: drop-shadow(0 2px 6px rgba(0,0,0,0.2));
+  }
+
+  .app-header h1 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    background: linear-gradient(120deg, #ffffff, #cffafe);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+
+  .tagline {
+    font-size: 0.85rem;
+    color: #b9e6f5;
+    margin-top: 6px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+  }
+
+  /* MENU INFERIOR (moderno) */
+  .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(12px);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 16px 22px;
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.05);
+    border-top: 1px solid rgba(0,0,0,0.05);
+    z-index: 100;
+  }
+
+  .nav-item {
+    background: transparent;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #5b6e8c;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    padding: 6px 12px;
+    border-radius: 40px;
+    font-family: 'Inter', sans-serif;
+  }
+
+  .nav-item i {
+    font-size: 1.5rem;
+    transition: transform 0.2s;
+  }
+
+  .nav-item.active {
+    color: #0f766e;
+    background: #e0f2fe;
+  }
+
+  .nav-item.active i {
+    transform: translateY(-2px);
+    color: #0f766e;
+  }
+
+  /* CONTEÚDO PRINCIPAL */
+  .screen {
+    display: none;
+    padding: 24px 20px 40px;
+    animation: fadeSlide 0.25s ease-out;
+  }
+
+  .screen.active-screen {
+    display: block;
+  }
+
+  @keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(12px);}
+    to { opacity: 1; transform: translateY(0);}
+  }
+
+  h2 {
+    font-size: 1.65rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: -0.3px;
+    background: linear-gradient(135deg, #1e2a3a, #0f3b4c);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    display: inline-block;
+  }
+
+  .card-modern {
+    background: white;
+    border-radius: 28px;
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.03), 0 2px 6px rgba(0,0,0,0.05);
+    transition: all 0.2s;
+    border: 1px solid #eef2f6;
+  }
+
+  .service-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 8px;
+  }
+
+  .service-badge {
+    background: #f1f5f9;
+    border-radius: 60px;
+    padding: 12px 18px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #0f3b4c;
+    flex: 1 0 auto;
+    transition: all 0.2s;
+    border: 1px solid #e2edf2;
+  }
+
+  .service-badge i {
+    font-size: 1.3rem;
+    color: #15803d;
+  }
+
+  .btn-primary {
+    background: linear-gradient(105deg, #0f766e, #14b8a6);
+    border: none;
+    padding: 14px 18px;
+    border-radius: 48px;
+    font-weight: 700;
+    font-size: 1rem;
+    color: white;
+    width: 100%;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.2s;
+    box-shadow: 0 4px 8px rgba(15,118,110,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-family: 'Inter', sans-serif;
+  }
+
+  .btn-secondary {
+    background: white;
+    border: 1.5px solid #cbd5e1;
+    padding: 12px 16px;
+    border-radius: 48px;
+    font-weight: 600;
+    width: 100%;
+    cursor: pointer;
+    transition: 0.2s;
+    color: #1e293b;
+  }
+
+  .btn-secondary i {
+    color: #2c7a4d;
+  }
+
+  .input-group {
+    margin-bottom: 18px;
+  }
+
+  .input-group label {
+    font-weight: 600;
+    font-size: 0.85rem;
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+  }
+
+  input, textarea, select {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 20px;
+    border: 1px solid #cbd5e1;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    transition: 0.2s;
+    background: #ffffff;
+    resize: vertical;
+  }
+
+  input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #14b8a6;
+    box-shadow: 0 0 0 3px rgba(20,184,166,0.2);
+  }
+
+  .contact-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .whats-btn-large {
+    background: #25D366;
+    color: white;
+    border: none;
+    border-radius: 60px;
+    padding: 15px 20px;
+    font-weight: bold;
+    flex: 1;
+  }
+
+  .info-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 16px 0;
+  }
+
+  .info-icon {
+    width: 44px;
+    height: 44px;
+    background: #e9f5f3;
+    border-radius: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0f766e;
+    font-size: 1.4rem;
+  }
+
+  .divider {
+    height: 1px;
+    background: #e2e8f0;
+    margin: 20px 0;
+  }
+
+  .highlight {
+    background: #fefce8;
+    border-left: 5px solid #facc15;
+  }
+
+  footer small {
+    font-size: 0.7rem;
+    text-align: center;
+    display: block;
+    margin-top: 32px;
+    color: #7c8b9f;
+  }
+
+  @media (max-width: 480px) {
+    .screen {
+      padding: 18px 16px 40px;
+    }
+    .service-badge {
+      width: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="app-header">
+  <div class="logo-area">
+    <i class="fas fa-dove logo-icon"></i>
+    <h1>Dodo Fibras</h1>
+  </div>
+  <div class="tagline">🔧 Especialistas em fibra de vidro | performance & estética</div>
+</header>
+
+<!-- TELAS / SEÇÕES -->
+<section id="homeScreen" class="screen active-screen">
+  <h2><i class="fas fa-home me-2"></i> Bem-vindo</h2>
+  <div class="card-modern">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 12px;">
+      <i class="fas fa-microchip" style="font-size: 2rem; color: #0f766e;"></i>
+      <div><strong style="font-size: 1.2rem;">+12 anos</strong><br>consertando com excelência</div>
+    </div>
+    <p style="line-height: 1.45; color: #334155;">Na Dodo Fibras, transformamos danos em resultados impecáveis. Reparos estruturais, restauração automotiva e personalização com alto padrão.</p>
+  </div>
+  
+  <div class="card-modern">
+    <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between;">
+      <div><i class="fas fa-check-circle" style="color: #15803d;"></i> 100% artesanal</div>
+      <div><i class="fas fa-tachometer-alt"></i> Entrega rápida</div>
+      <div><i class="fas fa-paint-roller"></i> Acabamento premium</div>
+    </div>
+  </div>
+
+  <div class="card-modern highlight">
+    <i class="fas fa-calendar-check"></i>  <strong>Agende já</strong> — orçamento sem compromisso.
+    <div class="btn-primary" style="margin-top: 14px;" onclick="showScreen('agendamentoScreen')">
+      <i class="fab fa-whatsapp"></i> Solicitar Agendamento
+    </div>
+  </div>
+
+  <div class="card-modern">
+    <i class="fas fa-star" style="color: #eab308;"></i> <strong>Diferenciais Dodo</strong><br>
+    ✔ Matéria-prima de alta resistência<br>
+    ✔ Pintura automotiva com garantia<br>
+    ✔ Atendimento personalizado
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicosScreen" class="screen">
+  <h2><i class="fas fa-tools"></i> Serviços técnicos</h2>
+  <div class="service-grid">
+    <div class="service-badge"><i class="fas fa-car"></i> Conserto para-choque</div>
+    <div class="service-badge"><i class="fas fa-motorcycle"></i> Peças para moto carenagem</div>
+    <div class="service-badge"><i class="fas fa-palette"></i> Personalização (kits)</div>
+    <div class="service-badge"><i class="fas fa-brush"></i> Reparos estruturais fibra</div>
+    <div class="service-badge"><i class="fas fa-paint-roller"></i> Acabamento e pintura profissional</div>
+    <div class="service-badge"><i class="fas fa-water"></i> Verniz UV e proteção</div>
+  </div>
+  <div class="card-modern" style="margin-top: 12px;">
+    <i class="fas fa-clock"></i> Prazo médio: 2 a 5 dias úteis*  
+    <div class="btn-secondary" style="margin-top: 14px;" onclick="showScreen('agendamentoScreen')">
+      Consultar disponibilidade
+    </div>
+  </div>
+</section>
+
+<!-- AGENDAMENTO (FORM + WHATSAPP) -->
+<section id="agendamentoScreen" class="screen">
+  <h2><i class="fab fa-whatsapp"></i> Agendar serviço</h2>
+  <div class="card-modern">
+    <p style="margin-bottom: 18px; font-weight: 500;">Preencha os dados e um especialista retornará via WhatsApp. 📲</p>
+    
+    <div class="input-group">
+      <label><i class="fas fa-user"></i> Nome completo</label>
+      <input type="text" id="formNome" placeholder="Ex: Carlos Eduardo">
+    </div>
+    <div class="input-group">
+      <label><i class="fas fa-concierge-bell"></i> Tipo de serviço</label>
+      <input type="text" id="formServico" placeholder="Ex: Conserto de parachoque / Carenagem">
+    </div>
+    <div class="input-group">
+      <label><i class="fas fa-calendar-alt"></i> Data preferencial</label>
+      <input type="date" id="formData">
+    </div>
+    <div class="input-group">
+      <label><i class="fas fa-comment-dots"></i> Detalhes (veículo, danos, fotos)</label>
+      <textarea rows="3" id="formMsg" placeholder="Descreva o problema ou necessidade..."></textarea>
+    </div>
+
+    <div class="btn-primary" onclick="enviarAgendamentoWhats()">
+      <i class="fab fa-whatsapp"></i> Enviar agendamento
+    </div>
+    <div style="font-size: 12px; margin-top: 12px; color: #475569; text-align: center;">
+      *Você será redirecionado ao WhatsApp oficial Dodo Fibras
+    </div>
+  </div>
+  <div class="card-modern">
+    <i class="fas fa-info-circle"></i> Atendimento rápido de segunda a sábado. Após envio, confirmamos horário.
+  </div>
+</section>
+
+<!-- CONTATO melhorado -->
+<section id="contatoScreen" class="screen">
+  <h2><i class="fas fa-headset"></i> Fale conosco</h2>
+  <div class="card-modern">
+    <div class="contact-card">
+      <i class="fab fa-whatsapp" style="font-size: 2.8rem; color:#25D366;"></i>
+      <div style="flex:1">
+        <strong>Atendimento direto</strong><br>
+        <span style="font-size: 0.9rem;">Resposta em até 1h (horário comercial)</span>
+        <div class="btn-primary" style="margin-top: 12px; background: #25D366;" onclick="abrirWhatsAppContato()">
+          <i class="fab fa-whatsapp"></i> Chamar agora
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-modern">
+    <div class="info-row">
+      <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+      <div><strong>📍 Oficina Central</strong><br>Rua das Oficinas, 420 – Bairro Industrial</div>
+    </div>
+    <div class="info-row">
+      <div class="info-icon"><i class="fas fa-clock"></i></div>
+      <div><strong>🕒 Horário</strong><br>Seg–Sex: 8h – 18h | Sáb: 8h – 13h</div>
+    </div>
+    <div class="info-row">
+      <div class="info-icon"><i class="fas fa-envelope"></i></div>
+      <div><strong>E-mail</strong><br>contato@dodofibras.com.br</div>
+    </div>
+  </div>
+  
+  <div class="card-modern">
+    <i class="fas fa-shield-alt"></i> Qualidade garantida em reparos de fibra de vidro, carbono e pintura automotiva.
+  </div>
+</section>
+
+<!-- MENU NAVEGAÇÃO INFERIOR -->
+<nav class="bottom-nav">
+  <button class="nav-item" data-screen="homeScreen">
+    <i class="fas fa-home"></i><span>Início</span>
+  </button>
+  <button class="nav-item" data-screen="servicosScreen">
+    <i class="fas fa-cogs"></i><span>Serviços</span>
+  </button>
+  <button class="nav-item" data-screen="agendamentoScreen">
+    <i class="fas fa-calendar-check"></i><span>Agendar</span>
+  </button>
+  <button class="nav-item" data-screen="contatoScreen">
+    <i class="fas fa-phone-alt"></i><span>Contato</span>
+  </button>
+</nav>
+
+<script>
+  // ==================== NÚMERO OFICIAL ATUALIZADO ====================
+  // Telefone: 84987263395 -> formato internacional: 55 + DDD (84) + 987263395 = 5584987263395
+  const NUMERO_OFICIAL = "5584987263395";   // NÚMERO REAL (WhatsApp Dodo Fibras)
+
+  // ==================== FUNÇÕES DE NAVEGAÇÃO ====================
+  function showScreen(screenId) {
+    // Esconde todas as telas
+    document.querySelectorAll('.screen').forEach(screen => {
+      screen.classList.remove('active-screen');
+    });
+    const targetScreen = document.getElementById(screenId);
+    if(targetScreen) targetScreen.classList.add('active-screen');
+    
+    // Atualiza estilo ativo do menu
+    document.querySelectorAll('.nav-item').forEach(btn => {
+      btn.classList.remove('active');
+      if(btn.getAttribute('data-screen') === screenId) {
+        btn.classList.add('active');
+      }
+    });
+  }
+  
+  // Eventos para o menu inferior
+  document.querySelectorAll('.nav-item').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      const screenTarget = this.getAttribute('data-screen');
+      if(screenTarget) showScreen(screenTarget);
+    });
+  });
+  
+  // Função que retorna o número correto
+  function getNumeroWhats() {
+    return NUMERO_OFICIAL;
+  }
+  
+  // Função Agendamento (formulário refinado)
+  function enviarAgendamentoWhats() {
+    let nome = document.getElementById("formNome").value.trim();
+    let servico = document.getElementById("formServico").value.trim();
+    let data = document.getElementById("formData").value;
+    let detalhes = document.getElementById("formMsg").value.trim();
+    
+    if(!nome) {
+      alert("⚠️ Por favor, digite seu nome.");
+      return;
+    }
+    if(!servico) {
+      alert("⚠️ Informe o serviço desejado.");
+      return;
+    }
+    
+    // Montagem profissional da mensagem
+    let dataFormatada = data ? data : "Não definida";
+    let msgDetalhes = detalhes ? detalhes : "Sem detalhes adicionais.";
+    
+    let texto = `*📌 NOVO AGENDAMENTO - DODO FIBRAS*%0A%0A👤 *Cliente:* ${encodeURIComponent(nome)}%0A🔧 *Serviço:* ${encodeURIComponent(servico)}%0A📅 *Data preferencial:* ${dataFormatada}%0A📝 *Detalhes:* ${encodeURIComponent(msgDetalhes)}%0A%0A✅ Aguardo confirmação de horário. Obrigado!`;
+    
+    let numero = getNumeroWhats();
+    let link = `https://wa.me/${numero}?text=${texto}`;
+    window.open(link, "_blank");
+  }
+  
+  // Função para abrir WhatsApp direto (contato)
+  function abrirWhatsAppContato() {
+    let numero = getNumeroWhats();
+    let mensagemPadrao = "Olá! Gostaria de mais informações sobre os serviços da Dodo Fibras.";
+    let link = `https://wa.me/${numero}?text=${encodeURIComponent(mensagemPadrao)}`;
+    window.open(link, "_blank");
+  }
+  
+  // Expor funções globalmente
+  window.showScreen = showScreen;
+  window.enviarAgendamentoWhats = enviarAgendamentoWhats;
+  window.abrirWhatsAppContato = abrirWhatsAppContato;
+  
+  // Compatibilidade com chamadas antigas ou alternativas
+  window.abrirWhats = abrirWhatsAppContato;
+  window.agendar = enviarAgendamentoWhats;
+  
+  window.showTab = function(tabId) {
+    const mapping = {
+      'home': 'homeScreen',
+      'servicos': 'servicosScreen',
+      'agendamento': 'agendamentoScreen',
+      'contato': 'contatoScreen'
+    };
+    let newId = mapping[tabId];
+    if(newId) showScreen(newId);
+    else showScreen(tabId + "Screen");
+  };
+  
+  // Inicializar estado ativo e data mínima
+  document.addEventListener("DOMContentLoaded", function() {
+    let activeScreen = document.querySelector(".screen.active-screen");
+    if(activeScreen) {
+      let activeId = activeScreen.getAttribute("id");
+      document.querySelectorAll(".nav-item").forEach(btn => {
+        btn.classList.remove("active");
+        if(btn.getAttribute("data-screen") === activeId) {
+          btn.classList.add("active");
+        }
+      });
+    } else {
+      showScreen('homeScreen');
+    }
+    
+    let today = new Date().toISOString().split('T')[0];
+    let dateInput = document.getElementById("formData");
+    if(dateInput) dateInput.min = today;
+  });
+</script>
+
+<footer style="text-align: center; padding: 16px 12px 8px; font-size: 11px; color: #6c7a91; background: transparent;">
+  <small>© 2025 Dodo Fibras — Excelência em reparos de fibra de vidro. Profissionalismo e garantia.</small>
+</footer>
+</body>
+</html>
+```
